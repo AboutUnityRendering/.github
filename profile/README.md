@@ -1,93 +1,42 @@
 # Unity 渲染技术
 
-渲染管线、通道、光照、阴影、后处理、实例化和光线追踪。维度用 2D、3D 筛选。
+按管线和渲染技术查找。2D、3D 仅作示例提示，材质实现可转至着色器目录。
 
-## 按任务查找
+[返回 Unity 总目录](https://github.com/AboutUnity)　·　[着色器与材质](https://github.com/AboutUnityShader)　·　[性能分析与优化](https://github.com/AboutUnityOptimizing)　·　[粒子与模拟](https://github.com/AboutUnityParticles)　·　[视觉特效](https://github.com/AboutUnityVFXs)
 
-- 渲染管线 · [ScriptableRenderPipeline](https://github.com/AboutUnityRendering/ScriptableRenderPipeline)
-- 光线追踪 · [UnityRayTracingGem](https://github.com/AboutUnityRendering/UnityRayTracingGem)
-- 屏幕空间反射 · [UnitySSR](https://github.com/AboutUnityRendering/UnitySSR)
-- 精灵实例化 · [NSprites](https://github.com/AboutUnityRendering/NSprites)
+## 管线与通道
 
-先选管线、可见性与实例化、光照阴影、后处理、体积效果或光线追踪。2D 与 3D 用作辅助筛选。
+- **SRP 与管线实现**　[Graphics](https://github.com/AboutUnityShader/Graphics) · [ScriptableRenderPipeline](https://github.com/AboutUnityRendering/ScriptableRenderPipeline) · [Unity-MPipeline](https://github.com/AboutUnityRendering/Unity-MPipeline) · [ToyRenderPipeline](https://github.com/AboutUnityRendering/ToyRenderPipeline)
+- **URP 与 HDRP 扩展**　[RendererFeatureBlitMat](https://github.com/AboutUnityRendering/RendererFeatureBlitMat) · [HDRP-Custom-Passes](https://github.com/AboutUnityRendering/HDRP-Custom-Passes) · [DynamicAddPassFeature](https://github.com/AboutUnityRendering/DynamicAddPassFeature)
+- **纹理采集与原生插件**　[Unity3D-LowCost-Depth-OpaqueTexture](https://github.com/AboutUnityRendering/Unity3D-LowCost-Depth-OpaqueTexture) · [NativeRenderingPlugin](https://github.com/AboutUnityRendering/NativeRenderingPlugin)
 
-## 相关目录
+## 几何与可见性
 
-- [Unity 开发 · 总目录与通用组件](https://github.com/AboutUnity)
-- [Unity 着色器与材质](https://github.com/AboutUnityShader)
-- [Unity 性能分析与优化](https://github.com/AboutUnityOptimizing)
-- [Unity 视觉特效](https://github.com/AboutUnityVFXs)
-- [Unity 粒子与模拟](https://github.com/AboutUnityParticles)
+- **精灵实例化 · 2D**　[NSprites](https://github.com/AboutUnityRendering/NSprites) · [Age-of-Sprites](https://github.com/AboutUnityRendering/Age-of-Sprites) · [UnitySpriteGPUInstancing](https://github.com/AboutUnityRendering/UnitySpriteGPUInstancing)
+- **GPU 批量绘制**　[Unity-GPU-Instancing](https://github.com/AboutUnityRendering/Unity-GPU-Instancing) · [UnityURP-MobileDrawMeshInstancedIndirectExample](https://github.com/AboutUnityRendering/UnityURP-MobileDrawMeshInstancedIndirectExample) · [Indirect-Rendering-With-Compute-Shaders](https://github.com/AboutUnityRendering/Indirect-Rendering-With-Compute-Shaders)
+- **透明与空间成像**　[oit-unity](https://github.com/AboutUnityRendering/oit-unity) · [UnityGaussianSplatting](https://github.com/AboutUnityRendering/UnityGaussianSplatting)
 
-## 专题索引
+## 光照与阴影
 
-### 体积与大气
+- **2D 光照与投影**　[Unity2DShadows](https://github.com/AboutUnityRendering/Unity2DShadows) · [optimized-2d-lighting-unity](https://github.com/AboutUnityRendering/optimized-2d-lighting-unity)
+- **光照贴图与阴影**　[PrefabLightmapping](https://github.com/AboutUnity/PrefabLightmapping) · [ScrollingStaticShadowmap](https://github.com/AboutUnityRendering/ScrollingStaticShadowmap) · [ShadowVolume](https://github.com/AboutUnityRendering/ShadowVolume)
+- **全局光照与反射**　[SDFGITest](https://github.com/AboutUnityShader/SDFGITest) · [UnitySSR](https://github.com/AboutUnityRendering/UnitySSR) · [Unity-ScreenSpaceReflections-URP](https://github.com/AboutUnityRendering/Unity-ScreenSpaceReflections-URP)
+- **光线追踪 · 3D**　[UnityRayTracingGem](https://github.com/AboutUnityRendering/UnityRayTracingGem) · [unity_raytrace](https://github.com/AboutUnityRendering/unity_raytrace) · [SimpleRayTracing](https://github.com/AboutUnityRendering/SimpleRayTracing) · [UnityPathTracer](https://github.com/AboutUnityRendering/UnityPathTracer)
 
-- [KinoFog](https://github.com/AboutUnityRendering/KinoFog)
-- [UnityVolumetricCloudsURP](https://github.com/AboutUnityRendering/UnityVolumetricCloudsURP)
-- [VolumetricLights](https://github.com/AboutUnityRendering/VolumetricLights)
+## 环境与体积
 
-### 光照与阴影
+- **大气、云与雾**　[KinoFog](https://github.com/AboutUnityRendering/KinoFog) · [UnityVolumetricCloudsURP](https://github.com/AboutUnityRendering/UnityVolumetricCloudsURP) · [Unity-Atmosphere-with-multiple-Scattering](https://github.com/AboutUnityRendering/Unity-Atmosphere-with-multiple-Scattering) · [VolumetricLights](https://github.com/AboutUnityRendering/VolumetricLights)
+- **天空、昼夜与星表**　[Unity-Night-Day-System](https://github.com/AboutUnity/Unity-Night-Day-System) · [StarrySky](https://github.com/AboutUnityGame/StarrySky)
+- **水体与植被**　[crest](https://github.com/AboutUnity/crest) · [Critias-FoliageSystem](https://github.com/AboutUnityRendering/Critias-FoliageSystem)
 
-- [PrefabLightmapping](https://github.com/AboutUnity/PrefabLightmapping)
-- [ScrollingStaticShadowmap](https://github.com/AboutUnityRendering/ScrollingStaticShadowmap)
-- [ShadowVolume](https://github.com/AboutUnityRendering/ShadowVolume)
-- [Unity2DShadows](https://github.com/AboutUnityRendering/Unity2DShadows)
-- [SDFGITest](https://github.com/AboutUnityShader/SDFGITest) · 基于距离场的全局光照实验，含 BVH 与着色计算。
+## 屏幕空间与后处理
 
-### 光线追踪
+- **景深、辉光与快门**　[KinoBokeh](https://github.com/AboutUnityRendering/KinoBokeh) · [KinoBloom](https://github.com/AboutUnityRendering/KinoBloom) · [RollingShutter](https://github.com/AboutUnity/RollingShutter)
+- **描边与扫描**　[Outline-Effect](https://github.com/AboutUnityRendering/Outline-Effect) · [Post-Processing-Wireframe-Outlines](https://github.com/AboutUnityVFXs/Post-Processing-Wireframe-Outlines) · [Unity3D_ScanLine-ScanArea_Example](https://github.com/AboutUnity/Unity3D_ScanLine-ScanArea_Example) · [UnitySpecialEffectWithDepth](https://github.com/AboutUnity/UnitySpecialEffectWithDepth)
+- **调色与风格化**　[AmplifyColor](https://github.com/AboutUnityVFXs/AmplifyColor) · [UnityGenshinPostProcessing](https://github.com/AboutUnityRendering/UnityGenshinPostProcessing) · [stippling-effect](https://github.com/AboutUnityShader/stippling-effect) · [Vaporwave_Unity](https://github.com/AboutUnityVFXs/Vaporwave_Unity)
+- **故障与录像效果**　[Unity-KinoGlitch-LWRP-PostProcessing](https://github.com/AboutUnityRendering/Unity-KinoGlitch-LWRP-PostProcessing) · [VhsFx](https://github.com/AboutUnityRendering/VhsFx)
+- **时域处理与抗锯齿**　[temporal](https://github.com/AboutUnity/temporal) · [TAA_Unity_URP](https://github.com/AboutUnityRendering/TAA_Unity_URP)
 
-- [unity_raytrace](https://github.com/AboutUnityRendering/unity_raytrace)
-- [SimpleRayTracing](https://github.com/AboutUnityRendering/SimpleRayTracing)
-
-### 几何与可见性
-
-- [Critias-FoliageSystem](https://github.com/AboutUnityRendering/Critias-FoliageSystem)
-- [Unity-GPU-Instancing](https://github.com/AboutUnityRendering/Unity-GPU-Instancing)
-- [UnitySpriteGPUInstancing](https://github.com/AboutUnityRendering/UnitySpriteGPUInstancing)
-- [oit-unity](https://github.com/AboutUnityRendering/oit-unity)
-- [UnityURP-MobileDrawMeshInstancedIndirectExample](https://github.com/AboutUnityRendering/UnityURP-MobileDrawMeshInstancedIndirectExample)
-
-### 大气与体积
-
-- [Unity-Night-Day-System](https://github.com/AboutUnity/Unity-Night-Day-System) · 昼夜变化与天空盒渲染。
-
-### 大气与水体
-
-- [Unity-Atmosphere-with-multiple-Scattering](https://github.com/AboutUnityRendering/Unity-Atmosphere-with-multiple-Scattering)
-- [crest](https://github.com/AboutUnity/crest)
-
-### 屏幕空间与后处理
-
-- [KinoBokeh](https://github.com/AboutUnityRendering/KinoBokeh)
-- [Outline-Effect](https://github.com/AboutUnityRendering/Outline-Effect)
-- [RollingShutter](https://github.com/AboutUnity/RollingShutter)
-- [Unity3D_ScanLine-ScanArea_Example](https://github.com/AboutUnity/Unity3D_ScanLine-ScanArea_Example) · Unity 相机扫描线与区域扫描效果示例。
-- [UnitySpecialEffectWithDepth](https://github.com/AboutUnity/UnitySpecialEffectWithDepth)
-- [temporal](https://github.com/AboutUnity/temporal)
-- [KinoBloom](https://github.com/AboutUnityRendering/KinoBloom)
-- [Unity-KinoGlitch-LWRP-PostProcessing](https://github.com/AboutUnityRendering/Unity-KinoGlitch-LWRP-PostProcessing)
-- [stippling-effect](https://github.com/AboutUnityShader/stippling-effect)
-- [AmplifyColor](https://github.com/AboutUnityVFXs/AmplifyColor)
-- [Post-Processing-Wireframe-Outlines](https://github.com/AboutUnityVFXs/Post-Processing-Wireframe-Outlines)
-- [UnityGenshinPostProcessing](https://github.com/AboutUnityRendering/UnityGenshinPostProcessing)
-- [Vaporwave_Unity](https://github.com/AboutUnityVFXs/Vaporwave_Unity)
-- [VhsFx](https://github.com/AboutUnityRendering/VhsFx)
-
-### 星空与星表
-
-- [StarrySky](https://github.com/AboutUnityGame/StarrySky) · 星表数据加载、星体生成与星座展示示例。
-
-### 管线与通道
-
-- [RendererFeatureBlitMat](https://github.com/AboutUnityRendering/RendererFeatureBlitMat) · Unity 渲染特性示例，使用材质 Blit 实现去色效果。
-- [Unity3D-LowCost-Depth-OpaqueTexture](https://github.com/AboutUnityRendering/Unity3D-LowCost-Depth-OpaqueTexture) · Unity 相机深度与不透明纹理采集示例。
-- [Graphics](https://github.com/AboutUnityShader/Graphics)
-- [Unity-MPipeline](https://github.com/AboutUnityRendering/Unity-MPipeline)
-
-### 精灵实例化 · NSprites
-
-- [Age-of-Sprites](https://github.com/AboutUnityRendering/Age-of-Sprites)
-
+---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityRendering/repositories)
